@@ -1,4 +1,12 @@
-# MITRA Club Attendance Portal
+# MITRA Attendance
+
+<p align="center">
+  <img src="./docs/readme-hero.svg" width="100%" alt="MITRA Attendance — Member, team &amp; attendance analytics" />
+</p>
+
+<p align="center">
+  <a href="#overview">Overview</a> &nbsp;·&nbsp; <a href="#key-features">Key Features</a> &nbsp;·&nbsp; <a href="#system-architecture">System Architecture</a> &nbsp;·&nbsp; <a href="#technology-stack">Technology Stack</a> &nbsp;·&nbsp; <a href="#project-structure">Project Structure</a> &nbsp;·&nbsp; <a href="#analytics-architecture">Analytics Architecture</a>
+</p>
 
 <div align="center">
 
