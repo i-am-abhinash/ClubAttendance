@@ -1,10 +1,10 @@
-MITRA Club Attendance Portal
+# MITRA Club Attendance Portal
 
 <div align="center">
 
   <img src="./public/mitra-logo.png" alt="MITRA Logo" width="120"/>
 
-  <h2>MITRA Club Attendance Portal</h2>
+  
 
   <p><strong>Centralized Attendance, Member, Team and Analytics Management</strong></p>
 
@@ -23,49 +23,34 @@ MITRA Club Attendance Portal
 
 </div>
 
-Table of Contents
+## Contents
 
-Overview
+- [Overview](#overview)
+- [Problem Statement](#problem-statement)
+- [Proposed Solution](#proposed-solution)
+- [Objectives](#objectives)
+- [Key Features](#key-features)
+- [User Roles](#user-roles)
+- [Attendance Management](#attendance-management)
+- [Attendance Analytics](#attendance-analytics)
+- [Excel Integration](#excel-integration)
+- [Database](#database)
+- [Security and Access Control](#security-and-access-control)
+- [System Architecture](#system-architecture)
+- [Technology Stack](#technology-stack)
+- [Project Structure](#project-structure)
+- [Application Workflow](#application-workflow)
+- [User Interface](#user-interface)
+- [Responsive Design](#responsive-design)
+- [Deployment](#deployment)
+- [Future Improvements](#future-improvements)
+- [Project Information](#project-information)
+- [Environment Configuration](#environment-configuration)
+- [Data Flow](#data-flow)
+- [Analytics Architecture](#analytics-architecture)
+- [About MITRA](#about-mitra)
 
-Problem Statement
-
-Proposed Solution
-
-Objectives
-
-Key Features
-
-User Roles
-
-Attendance Management
-
-Attendance Analytics
-
-Excel Integration
-
-Database
-
-Security and Access Control
-
-System Architecture
-
-Technology Stack
-
-Project Structure
-
-Application Workflow
-
-User Interface
-
-Responsive Design
-
-Deployment
-
-Future Improvements
-
-Project Information
-
-Overview
+## Overview
 
 The MITRA Club Attendance Portal is a centralized web application developed for managing attendance and member information within MITRA — Machine Intelligence Technology Research and Advancement.
 
@@ -95,7 +80,7 @@ The application uses Firebase Authentication for authentication and Cloud Firest
 
 The frontend is built using React and Vite, with a responsive interface designed for desktop, laptop, tablet and mobile use.
 
-Problem Statement
+## Problem Statement
 
 Managing attendance for a student organization with multiple teams can become difficult when attendance and member information are maintained manually.
 
@@ -119,7 +104,7 @@ Difficulty incorporating spreadsheet-based attendance records into the system
 
 A centralized system is therefore required to manage club members, teams and attendance information efficiently.
 
-Proposed Solution
+## Proposed Solution
 
 The MITRA Club Attendance Portal provides a centralized digital solution for managing the club's attendance ecosystem.
 
@@ -161,7 +146,7 @@ Control access according to user roles
 
 The system gives administrators a complete view of the club while giving team leaders and members access appropriate to their responsibilities.
 
-Objectives
+## Objectives
 
 The main objectives of the project are:
 
@@ -189,7 +174,7 @@ Implement role-based access control.
 
 Provide a responsive interface for desktop and mobile devices.
 
-Key Features
+## Key Features
 
 Member Management
 
@@ -227,7 +212,7 @@ View team attendance
 
 View team analytics
 
-Attendance Management
+## Attendance Management
 
 The portal provides centralized attendance management.
 
@@ -251,7 +236,7 @@ Club-wide attendance
 
 Individual attendance
 
-User Roles
+## User Roles
 
 The application implements role-based access control.
 
@@ -345,7 +330,7 @@ Individual attendance statistics
 
 Attendance reports
 
-Attendance Management
+## Attendance Management
 
 Attendance records are associated with:
 
@@ -363,7 +348,7 @@ Timestamp
 
 The system maintains date-wise attendance records and supports attendance analytics at member, team and club levels.
 
-Attendance Analytics
+## Attendance Analytics
 
 The portal provides attendance analytics at three major levels.
 
@@ -446,7 +431,7 @@ Attendance Percentage =
 
 Attendance records without a valid attendance status are not included in the calculation.
 
-Excel Integration
+## Excel Integration
 
 The portal supports Excel-based attendance data processing.
 
@@ -510,7 +495,7 @@ Attendance percentage
 
 Reports can be used for further analysis and club administration.
 
-Database
+## Database
 
 The project uses Cloud Firestore as its primary application database.
 
@@ -557,7 +542,7 @@ markedAt
 
 The application uses member/date-based attendance identification to prevent duplicate attendance records for the same member on the same date.
 
-Security and Access Control
+## Security and Access Control
 
 Security is implemented using multiple layers.
 
@@ -588,7 +573,7 @@ Firestore Security Rules provide database-level authorization.
 
 This means access restrictions are not dependent only on the frontend interface.
 
-System Architecture
+## System Architecture
 
 The portal follows a React + Firebase architecture.
 
@@ -622,7 +607,7 @@ The portal follows a React + Firebase architecture.
                              | Role-based access  |
                              +--------------------+
 
-Technology Stack
+## Technology Stack
 
 Layer
 
@@ -660,7 +645,7 @@ Authentication
 
 Firebase Authentication
 
-Database
+## Database
 
 Cloud Firestore
 
@@ -676,7 +661,7 @@ Runtime / Package Manager
 
 Node.js / npm
 
-Project Structure
+## Project Structure
 
 ClubAttendance/
 |
@@ -714,7 +699,7 @@ ClubAttendance/
 +-- tailwind.config.js
 +-- README.md
 
-Application Workflow
+## Application Workflow
 
 The overall application workflow is:
 
@@ -753,7 +738,7 @@ The overall application workflow is:
                             v
                      Reports / Export
 
-User Interface
+## User Interface
 
 The portal uses a modern dashboard-oriented interface.
 
@@ -783,7 +768,7 @@ Responsive layouts
 
 The application also uses a dedicated MITRA favicon and application title through the main HTML entry point.
 
-Responsive Design
+## Responsive Design
 
 The portal is designed to support:
 
@@ -791,7 +776,7 @@ Desktop • Laptop • Tablet • Mobile
 
 The UI uses responsive layouts so that important functionality remains accessible on smaller screens.
 
-Deployment
+## Deployment
 
 The application is deployed using Firebase Hosting.
 
@@ -823,7 +808,7 @@ Source Repository
 
 The production application uses Firebase Hosting for the frontend and Firebase services for authentication and database operations.
 
-Environment Configuration
+## Environment Configuration
 
 Firebase configuration is supplied through environment variables.
 
@@ -839,7 +824,7 @@ VITE_FIREBASE_MEASUREMENT_ID
 
 Sensitive environment files should not be committed to the repository.
 
-Data Flow
+## Data Flow
 
 The main attendance data flow is:
 
@@ -875,7 +860,7 @@ The main attendance data flow is:
                          v
                     Reports
 
-Analytics Architecture
+## Analytics Architecture
 
 Attendance information is processed before being presented through the dashboard.
 
@@ -902,7 +887,7 @@ Member Statistics   Team Statistics
 
 This separation allows attendance data processing and UI presentation to remain independent.
 
-Future Improvements
+## Future Improvements
 
 Possible future improvements include:
 
@@ -920,13 +905,13 @@ Expanded MITRA club-management modules
 
 Enhanced reporting and data validation
 
-About MITRA
+## About MITRA
 
 MITRA — Machine Intelligence Technology Research and Advancement is a student-oriented technical club focused on technology, innovation, research and project development.
 
 The MITRA Club Attendance Portal is designed to support the club's internal member and attendance management requirements.
 
-Project Information
+## Project Information
 
 Item
 
@@ -948,7 +933,7 @@ Frontend
 
 React 19 + Vite
 
-Database
+## Database
 
 Cloud Firestore
 
